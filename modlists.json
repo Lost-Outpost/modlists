@@ -118,24 +118,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Ender108/Simonrim-Essentials/refs/heads/main/simonrim-essentials-mo2-edition-main.webp",
       "readme": "https://github.com/Ender108/Simonrim-Essentials/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Simonrim Essentials.wabbajack_4ebea16e-1dde-4219-a42a-3eb6703f737b",
+      "download": "https://authored-files.wabbajack.org/Simonrim Essentials.wabbajack_95366cf5-0283-44ec-8f8f-c227e8b66e12",
       "machineURL": "simonrimessentials",
       "discordURL": "https://discord.gg/WF66mMu",
       "websiteURL": "https://www.nexusmods.com/skyrimspecialedition/mods/168857",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "9tIG7JN/AoU=",
-      "Size": 365144057,
-      "NumberOfArchives": 243,
-      "SizeOfArchives": 18690879054,
-      "NumberOfInstalledFiles": 84765,
-      "SizeOfInstalledFiles": 31824399606,
-      "TotalSize": 50515278660
+      "Hash": "99lIH7ORorQ=",
+      "Size": 365216646,
+      "NumberOfArchives": 250,
+      "SizeOfArchives": 18895547471,
+      "NumberOfInstalledFiles": 85557,
+      "SizeOfInstalledFiles": 32890040526,
+      "TotalSize": 51785587997
     },
-    "version": "1.7",
+    "version": "1.8",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-09-12T12:32:44.1217236Z",
+    "dateUpdated": "2026-12-13T15:55:58.2341632Z",
     "repositoryName": ""
   },
   {
