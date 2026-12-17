@@ -216,7 +216,12 @@
       "machineURL": "Telsera",
       "discordURL": "https://discord.gg/WF66mMu",
       "websiteURL": "",
-      "nexusCollection": null
+      "nexusCollection": {
+        "collectionId": "569376",
+        "slug": "ju4c5j",
+        "domainName": "skyrimspecialedition",
+        "lastRevisionNumber": 1
+      }
     },
     "download_metadata": {
       "Hash": "EDnbcI8895g=",
