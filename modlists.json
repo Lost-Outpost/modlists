@@ -189,7 +189,7 @@
   },
   {
     "title": "TELSERA",
-    "description": "An adult-oriented (18+) Wabbajack list utilizing SSE's Anniversary Edition upgrade. The vision behind Telsera is primarily focused on performance-friendly visuals while retaining a consistent, stable, and engaging environment, as well as gameplay and mature narratives that don't stray too far from the game itself.",
+    "description": "An adult-oriented (18\u002B) Wabbajack list utilizing SSE\u0027s Anniversary Edition upgrade. The vision behind Telsera is primarily focused on performance-friendly visuals while retaining a consistent, stable, and engaging environment, as well as gameplay and mature narratives that don\u0027t stray too far from the game itself.",
     "author": "Foamimi",
     "maintainers": [
       "github/Foamimi"
@@ -198,11 +198,11 @@
     "official": false,
     "tags": [
       "NSFW",
-	    "Anniversary Edition",
+      "Anniversary Edition",
       "Creation Club",
       "Simonrim",
       "OStim Standalone",
-	    "Bottled Shaders"
+      "Bottled Shaders"
     ],
     "nsfw": true,
     "utility_list": false,
@@ -212,15 +212,15 @@
     "links": {
       "image": "https://github.com/Lost-Outpost/Telsera/blob/fff30a5b319a944039590f2d8ab8ebcc94439db3/images/TELSERA%20NEW.webp",
       "readme": "https://github.com/Lost-Outpost/Telsera/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/TELSERA.wabbajack_6f03120e-cf7e-4b81-bee3-3ae3b81f0e72",
+      "download": "https://authored-files.wabbajack.org/TELSERA.wabbajack_9e8a0a64-51ad-4e0b-8416-2d71335f490c",
       "machineURL": "Telsera",
       "discordURL": "https://discord.gg/WF66mMu",
       "websiteURL": "",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "1pBpAgukHGU=",
-      "Size": 963334816,
+      "Hash": "EDnbcI8895g=",
+      "Size": 963335301,
       "NumberOfArchives": 1667,
       "SizeOfArchives": 113605157634,
       "NumberOfInstalledFiles": 283675,
@@ -229,7 +229,7 @@
     },
     "version": "1.0.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-16T00:34:38.5195397Z",
+    "dateUpdated": "2026-12-17T03:14:54.5702166Z",
     "repositoryName": ""
   }
 ]
