@@ -210,7 +210,7 @@
     "DisplayVersionOnlyInInstallerView": false,
     "force_down": false,
     "links": {
-      "image": "https://raw.githubusercontent.com/Lost-Outpost/Telsera/4ca343c4d01b8db7959029a5a267e667c10a945e/images/TELSERA%20NEW.webp",
+      "image": "https://raw.githubusercontent.com/Lost-Outpost/Telsera/refs/heads/main/images/TELSERA%20NEW.webp",
       "readme": "https://github.com/Lost-Outpost/Telsera/blob/main/README.md",
       "download": "https://authored-files.wabbajack.org/TELSERA.wabbajack_9e8a0a64-51ad-4e0b-8416-2d71335f490c",
       "machineURL": "Telsera",
